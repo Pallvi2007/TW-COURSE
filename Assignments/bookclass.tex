@@ -1,0 +1,118 @@
+
+\documentclass{beamer}
+
+% Theme
+\usetheme{Madrid}
+\usecolortheme{default}
+
+% Packages
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+
+% Presentation details
+\title{Doxygen Documentation}
+\subtitle{TW Lab Assignment 9}
+\author{Pallvi}
+\institute{Malaviya National Institute of Technology Jaipur}
+\date{\today}
+
+\begin{document}
+	
+	%--------------------------------
+	% Slide 1: Title Slide
+	%--------------------------------
+	\begin{frame}
+		\titlepage
+	\end{frame}
+	
+	%--------------------------------
+	% Slide 2: Introduction
+	%--------------------------------
+	\begin{frame}{Introduction to Doxygen}
+		
+		\begin{itemize}
+			\item Doxygen is a documentation generation tool
+			used for C++ projects.
+			
+			\item It converts specially formatted comments
+			into structured documentation.
+			
+			\item It supports multiple output formats:
+			\begin{itemize}
+				\item HTML Documentation
+				\item PDF Documentation
+			\end{itemize}
+			
+			\item Important Doxygen commands:
+			\begin{itemize}
+				\item \texttt{@brief} -- Short description
+				\item \texttt{@param} -- Function parameters
+				\item \texttt{@return} -- Return value
+				\item \texttt{@class} -- Class documentation
+				\item \texttt{@todo} -- Pending tasks
+			\end{itemize}
+		\end{itemize}
+		
+	\end{frame}
+	
+	%--------------------------------
+	% Slide 3: Implementation
+	%--------------------------------
+	\begin{frame}{Implementation and Documentation Generation}
+		
+		\textbf{Project Source Files}
+		\begin{itemize}
+			\item Logger.h -- Logging class and LogLevel enum
+			\item CalculationEngine.h -- Mathematical operations
+			\item main.cpp -- Main application and project overview
+		\end{itemize}
+		
+		\vspace{0.3cm}
+		
+		\textbf{Documentation Workflow}
+		
+		\begin{enumerate}
+			\item Install Doxygen and Graphviz.
+			\item Add Doxygen comments to source files.
+			\item Configure the Doxyfile.
+			\item Generate documentation using:
+		\end{enumerate}
+		
+		\begin{block}{Generate HTML and LaTeX}
+			\texttt{doxygen Doxyfile}
+		\end{block}
+		
+		\begin{block}{Generate PDF}
+			\texttt{cd docs/latex}\\
+			\texttt{make}
+		\end{block}
+		
+	\end{frame}
+	
+	%--------------------------------
+	% Slide 4: Conclusion
+	%--------------------------------
+	\begin{frame}{Conclusion}
+		
+		\begin{itemize}
+			\item Doxygen simplifies C++ code documentation.
+			\item Special comments explain classes, functions,
+			parameters, and return values.
+			\item HTML documentation provides a
+			browser-friendly interface.
+			\item PDF documentation provides an
+			offline reference.
+		\end{itemize}
+		
+		\vspace{0.7cm}
+		
+		\begin{center}
+			\Large \textbf{Thank You!}
+			
+			\vspace{0.2cm}
+			\normalsize Questions?
+		\end{center}
+		
+	\end{frame}
+	
+\end{document}
