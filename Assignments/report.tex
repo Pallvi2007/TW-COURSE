@@ -1,0 +1,161 @@
+\documentclass[12pt,a4paper]{report}
+
+% Page layout: approximately 1-inch margins
+\usepackage[margin=1in]{geometry}
+
+% Packages for colours, chapter/section formatting, and headers
+\usepackage{xcolor}
+\usepackage{sectsty}
+\usepackage{fancyhdr}
+
+% Chapter, section, and subsection title formatting
+\chapterfont{\color{red}\bfseries\Huge}
+\sectionfont{\color{magenta}\itshape\Large}
+\subsectionfont{\color{orange}}
+
+% Document information (replace the placeholders)
+\newcommand{\studentname}{Your Name}
+\newcommand{\studentid}{Your ID}
+\newcommand{\coursetitle}{Technical Writing}
+\newcommand{\instructorname}{Course Instructor Name}
+
+\begin{document}
+
+%------------------------------------------------
+% TITLE PAGE (no header or footer)
+%------------------------------------------------
+\begin{titlepage}
+    \thispagestyle{empty}
+    \centering
+
+    \vspace*{2cm}
+
+    {\Huge\bfseries Introduction to LaTeX\par}
+
+    \vspace{2cm}
+
+    {\Large \studentname\par}
+
+    \vspace{0.5cm}
+
+    {\large Student ID: \studentid\par}
+
+    \vspace{1cm}
+
+    {\large Course: \coursetitle\par}
+
+    \vspace{0.5cm}
+
+    {\large Course Instructor: \instructorname\par}
+
+    \vspace{1cm}
+
+    {\large \today\par}
+
+    \vfill
+\end{titlepage}
+
+%------------------------------------------------
+% HEADER SETTINGS: from page 2 onwards
+%------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{} % Clear all existing header and footer fields
+
+\fancyhead[L]{\studentname}
+\fancyhead[C]{\coursetitle}
+\fancyhead[R]{\today}
+
+% Page number in the centre of the footer
+\fancyfoot[C]{\thepage}
+
+% Header rule
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+%------------------------------------------------
+% ABSTRACT
+%------------------------------------------------
+\begin{abstract}
+This document introduces the basics of LaTeX, a document preparation
+system commonly used for academic, technical, and scientific writing.
+It explains the structure of a LaTeX document and demonstrates how
+chapters, sections, subsections, page layout, title pages, and headers
+can be formatted. It also provides a simple example of using LaTeX
+commands and packages to prepare a well-organized report.
+\end{abstract}
+
+%------------------------------------------------
+% MAIN TEXT
+% In the report class, the top-level division is a chapter.
+%------------------------------------------------
+\chapter{Introduction}
+
+LaTeX is a document preparation system used to create structured
+documents such as reports, research papers, books, and assignments.
+It separates the content of a document from its visual formatting,
+allowing writers to focus on the material while LaTeX handles
+typesetting.
+
+\section{What is LaTeX?}
+
+LaTeX is built on the TeX typesetting system. It uses commands and
+environments to format text, create headings, insert mathematical
+expressions, and organize document content.
+
+\subsection{Advantages of LaTeX}
+
+LaTeX provides consistent formatting, automatic numbering,
+cross-referencing, bibliography management, and high-quality
+typesetting. It is particularly useful for documents containing
+mathematics, tables, figures, and references.
+
+\section{Basic Document Structure}
+
+A basic LaTeX document contains a preamble and a document body.
+The preamble defines the document class and loads packages.
+The body contains the text, headings, figures, tables, and other
+content that appears in the final document.
+
+\subsection{Document Class}
+
+The command \texttt{\textbackslash documentclass\{report\}}
+selects the report class. The options \texttt{12pt} and
+\texttt{a4paper} set the font size and paper size.
+
+\chapter{Formatting and Page Layout}
+
+LaTeX provides packages that make it easier to control the appearance
+of a document. In this example, the \texttt{geometry} package sets
+the page margins, while \texttt{sectsty} changes heading styles.
+
+\section{Heading Styles}
+
+The \texttt{sectsty} package is used to customize chapter, section,
+and subsection headings. Chapter titles are red, bold, and huge.
+Section titles are magenta, italic, and large. Subsection titles
+are orange.
+
+\subsection{Using Packages}
+
+Packages extend the features available in LaTeX. They are loaded
+in the preamble using the \texttt{\textbackslash usepackage}
+command.
+
+\section{Headers and Footers}
+
+The \texttt{fancyhdr} package controls headers and footers.
+The left header displays the student's name, the centre header
+displays the course title, and the right header displays the
+current date. The title page uses the \texttt{empty} page style,
+so it has no header or footer.
+
+\chapter{Conclusion}
+
+LaTeX is a useful tool for producing clear, consistent, and
+professional academic documents. By using document classes,
+packages, commands, and environments, users can control the
+structure and appearance of reports. This example demonstrates
+how to create a title page, abstract, chapters, coloured headings,
+and page headers in the report class.
+
+\end{document}
